@@ -1,0 +1,12 @@
+# Terraform
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+
+# SSH keys
+*.pem
+id_rsa
+id_rsa.pub
+
+# Ansible retry files
+*.retry
